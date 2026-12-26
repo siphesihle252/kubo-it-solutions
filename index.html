@@ -1,235 +1,210 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-ZA">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Siphesihle Ntwanambi — IT support, data analytics and AI business solutions.">
-  <title>Siphesihle Ntwanambi | IT & Data Analytics</title>
-  <style>
-    :root {
-      --bg: #0b1020; --panel: #121a2d; --panel2: #172238;
-      --text: #eef3ff; --muted: #aab6cc; --line: rgba(255,255,255,.11);
-      --accent: #69e0c0; --accent2: #8ab4ff; --max: 1120px;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0; color: var(--text); background:
-      radial-gradient(circle at 80% 5%, rgba(105,224,192,.12), transparent 28rem),
-      radial-gradient(circle at 5% 35%, rgba(138,180,255,.10), transparent 30rem), var(--bg);
-      font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    }
-    a { color: inherit; text-decoration: none; }
-    .wrap { width: min(var(--max), calc(100% - 40px)); margin: auto; }
-    header { position: sticky; top: 0; z-index: 10; background: rgba(11,16,32,.84); backdrop-filter: blur(16px); border-bottom: 1px solid var(--line); }
-    nav { min-height: 72px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
-    .brand { font-weight: 800; letter-spacing: -.04em; font-size: 1.08rem; }
-    .brand span { color: var(--accent); }
-    .navlinks { display:flex; gap:24px; align-items:center; color:var(--muted); font-size:.92rem; }
-    .navlinks a:hover { color:var(--accent); }
-    .menu { display:none; border:1px solid var(--line); background:var(--panel); color:var(--text); padding:8px 12px; border-radius:10px; }
-    .hero { padding: 104px 0 88px; display:grid; grid-template-columns: 1.35fr .65fr; gap:55px; align-items:center; }
-    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.16em; font-size:.76rem; font-weight:800; }
-    h1 { font-size:clamp(2.7rem, 6vw, 5.2rem); line-height:1.04; letter-spacing:-.065em; margin:18px 0 22px; }
-    h1 em { color:var(--accent); font-style:normal; }
-    .lead { max-width:690px; color:var(--muted); font-size:1.12rem; }
-    .actions { display:flex; gap:13px; flex-wrap:wrap; margin-top:30px; }
-    .btn { display:inline-flex; align-items:center; justify-content:center; padding:12px 19px; border-radius:12px; font-weight:750; border:1px solid var(--line); transition:.2s; }
-    .btn.primary { color:#07131a; background:var(--accent); border-color:var(--accent); }
-    .btn:hover { transform:translateY(-2px); }
-    .hero-card { border:1px solid var(--line); background:linear-gradient(145deg, rgba(23,34,56,.95), rgba(18,26,45,.88)); border-radius:24px; padding:28px; box-shadow:0 24px 80px rgba(0,0,0,.25); }
-    .monogram { width:76px; height:76px; display:grid; place-items:center; border-radius:22px; color:#07131a; background:linear-gradient(135deg,var(--accent),var(--accent2)); font-size:1.65rem; font-weight:900; letter-spacing:-.08em; }
-    .hero-card h2 { margin:20px 0 4px; font-size:1.3rem; }
-    .hero-card p { color:var(--muted); margin:0; }
-    .quick { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:24px; }
-    .quick div { padding:13px; border:1px solid var(--line); border-radius:13px; }
-    .quick strong { display:block; color:var(--accent); font-size:1.15rem; }
-    .quick small { color:var(--muted); }
-    section { padding:78px 0; border-top:1px solid var(--line); }
-    .section-head { max-width:700px; margin-bottom:34px; }
-    .section-head h2 { font-size:clamp(2rem,4vw,3rem); line-height:1.1; letter-spacing:-.05em; margin:10px 0; }
-    .section-head p { color:var(--muted); margin:0; }
-    .about-grid { display:grid; grid-template-columns:1.15fr .85fr; gap:24px; }
-    .panel { background:rgba(18,26,45,.82); border:1px solid var(--line); border-radius:20px; padding:26px; }
-    .panel p { color:var(--muted); margin-top:0; }
-    .focus-list { display:grid; gap:12px; }
-    .focus-item { display:flex; gap:13px; align-items:flex-start; }
-    .dot { flex:0 0 10px; height:10px; border-radius:50%; background:var(--accent); margin-top:9px; }
-    .focus-item strong { display:block; }
-    .focus-item span { color:var(--muted); font-size:.93rem; }
-    .skills { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
-    .skill { background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:18px; }
-    .skill h3 { margin:0 0 8px; font-size:1rem; }
-    .skill p { margin:0; color:var(--muted); font-size:.9rem; }
-    .tags { display:flex; gap:8px; flex-wrap:wrap; margin-top:18px; }
-    .tag { border:1px solid var(--line); border-radius:999px; padding:5px 10px; color:#d9e5f8; font-size:.8rem; background:rgba(255,255,255,.035); }
-    .projects { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
-    .project { display:flex; flex-direction:column; min-height:260px; }
-    .project .status { color:var(--accent); font-size:.76rem; font-weight:800; text-transform:uppercase; letter-spacing:.1em; }
-    .project h3 { font-size:1.2rem; line-height:1.25; margin:12px 0; }
-    .project p { color:var(--muted); font-size:.94rem; }
-    .project .tags { margin-top:auto; padding-top:14px; }
-    .certs { display:grid; grid-template-columns:repeat(2,1fr); gap:16px; }
-    .cert { display:flex; justify-content:space-between; align-items:center; gap:16px; }
-    .cert h3 { margin:0 0 5px; font-size:1.05rem; }
-    .cert p { margin:0; color:var(--muted); font-size:.9rem; }
-    .pill { white-space:nowrap; border-radius:999px; padding:6px 11px; background:rgba(105,224,192,.12); color:var(--accent); font-size:.78rem; font-weight:800; }
-    .contact { display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:center; }
-    .contact-card { background:linear-gradient(135deg,rgba(105,224,192,.12),rgba(138,180,255,.10)); border:1px solid var(--line); border-radius:22px; padding:28px; }
-    .contact-card p { color:var(--muted); }
-    footer { border-top:1px solid var(--line); padding:25px 0; color:var(--muted); font-size:.85rem; }
-    .foot { display:flex; justify-content:space-between; gap:15px; flex-wrap:wrap; }
-    @media (max-width:850px) {
-      .hero,.about-grid,.contact { grid-template-columns:1fr; }
-      .hero { padding-top:72px; gap:32px; }
-      .skills { grid-template-columns:repeat(2,1fr); }
-      .projects { grid-template-columns:1fr 1fr; }
-    }
-    @media (max-width:600px) {
-      .wrap { width:min(100% - 28px,var(--max)); }
-      .menu { display:block; }
-      .navlinks { display:none; position:absolute; top:72px; left:0; right:0; padding:18px 22px; background:#0e1628; border-bottom:1px solid var(--line); flex-direction:column; align-items:flex-start; }
-      .navlinks.open { display:flex; }
-      .hero { padding:60px 0; }
-      section { padding:58px 0; }
-      .skills,.projects,.certs { grid-template-columns:1fr; }
-      .cert { align-items:flex-start; flex-direction:column; }
-      h1 { font-size:2.8rem; }
-    }
-  </style>
+  <meta name="description" content="Kubo IT Solutions helps Cape Town small businesses with IT support, websites, Excel and Power BI reporting, and business automation.">
+  <meta name="theme-color" content="#101d35">
+  <title>Kubo IT Solutions | Technology that works for your business</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-<header>
-  <nav class="wrap">
-    <a class="brand" href="#home">SIPHE<span>.</span></a>
-    <button class="menu" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
-    <div class="navlinks" id="navlinks">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
-    </div>
-  </nav>
-</header>
-
-<main>
-  <div class="wrap hero" id="home">
-    <div>
-      <div class="eyebrow">IT support · Data analytics · Business solutions</div>
-      <h1>Turning technology<br>into <em>business value.</em></h1>
-      <p class="lead">I'm Siphesihle Ntwanambi, an IT and operations professional building practical skills in data analytics, Microsoft Power Platform and AI-enabled business solutions. I bring together hands-on technical support experience and real-world warehouse operations knowledge.</p>
-      <div class="actions">
-        <a class="btn primary" href="#projects">Explore my work</a>
-        <a class="btn" href="#contact">Get in touch</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Kubo IT Solutions home">
+        <span class="brand-mark">K</span>
+        <span class="brand-copy"><strong>KUBO</strong><small>IT SOLUTIONS</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact" class="nav-cta">Get a quote <span aria-hidden="true">↗</span></a>
       </div>
-    </div>
-    <aside class="hero-card">
-      <div class="monogram">SN</div>
-      <h2>Siphesihle Ntwanambi</h2>
-      <p>IT & Data Analytics Professional</p>
-      <div class="quick">
-        <div><strong>PL-900</strong><small>Certified</small></div>
-        <div><strong>PL-300</strong><small>In preparation</small></div>
-        <div><strong>IT</strong><small>Technical support</small></div>
-        <div><strong>Ops</strong><small>Warehouse experience</small></div>
-      </div>
-    </aside>
-  </div>
+    </nav>
+  </header>
 
-  <section id="about">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">A little about me</div><h2>Technology meets operations.</h2><p>I enjoy solving practical problems, improving processes and helping people get more value from technology.</p></div>
-      <div class="about-grid">
-        <div class="panel">
-          <p>My background combines IT technical support with previous warehouse management experience at Massmart. Working across technical support and operational environments has shaped how I approach problems: understand the process, identify the root cause, and find a solution that works for the people using it.</p>
-          <p>I'm currently strengthening my data analytics capabilities with Power BI and developing toward AI Business Solutions / AI consulting. My goal is to help organisations use data, automation and AI to make better decisions and improve everyday work.</p>
-        </div>
-        <div class="panel">
-          <div class="focus-list">
-            <div class="focus-item"><i class="dot"></i><div><strong>Technical support</strong><span>Troubleshooting, user support and IT operations.</span></div></div>
-            <div class="focus-item"><i class="dot"></i><div><strong>Warehouse operations</strong><span>Operational processes, team coordination and service delivery.</span></div></div>
-            <div class="focus-item"><i class="dot"></i><div><strong>Data & reporting</strong><span>Learning to turn raw data into useful insights and dashboards.</span></div></div>
-            <div class="focus-item"><i class="dot"></i><div><strong>AI business solutions</strong><span>Exploring automation and practical AI use cases for business.</span></div></div>
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> CAPE TOWN · SMALL BUSINESS TECHNOLOGY</p>
+          <h1>Technology that works <span>for your business.</span></h1>
+          <p class="hero-intro">Practical IT, digital and data solutions that help your business work smarter, serve customers better and grow with confidence.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#contact">Let's talk about your project <span aria-hidden="true">→</span></a>
+            <a class="button button-ghost" href="#services">Explore services</a>
+          </div>
+          <div class="hero-proof">
+            <span class="proof-icon">✦</span>
+            <p>Personal service. Practical solutions. Clear pricing.</p>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="skills">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">What I work with</div><h2>Skills & tools.</h2><p>A growing toolkit across support, analytics and business technology.</p></div>
-      <div class="skills">
-        <article class="skill"><h3>Data & reporting</h3><p>Excel, Power BI, Power Query, data cleaning and report development.</p><div class="tags"><span class="tag">Excel</span><span class="tag">Power BI</span><span class="tag">Power Query</span></div></article>
-        <article class="skill"><h3>Microsoft platform</h3><p>Power Platform fundamentals and business application concepts.</p><div class="tags"><span class="tag">Power Apps</span><span class="tag">Power Automate</span><span class="tag">Dataverse</span></div></article>
-        <article class="skill"><h3>IT support</h3><p>End-user support, troubleshooting, diagnosis and software installation.</p><div class="tags"><span class="tag">Help desk</span><span class="tag">Office 365</span><span class="tag">Ticketing</span></div></article>
-        <article class="skill"><h3>Operations</h3><p>Warehouse processes, operational coordination and problem-solving.</p><div class="tags"><span class="tag">Warehouse</span><span class="tag">Process improvement</span><span class="tag">Customer service</span></div></article>
-      </div>
-    </div>
-  </section>
-
-  <section id="projects">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">Selected work</div><h2>Projects & case studies.</h2><p>Practical work that demonstrates how I approach data, technology and operational challenges. Add links to your finished files or GitHub repositories as each project is published.</p></div>
-      <div class="projects">
-        <article class="panel project">
-          <div class="status">In progress</div><h3>Job Market Data Preparation</h3>
-          <p>Preparing a job-postings dataset for analysis, including combining salary fields and shaping source files in Power Query as part of a data analytics learning project.</p>
-          <div class="tags"><span class="tag">Power Query</span><span class="tag">Excel</span><span class="tag">Data cleaning</span></div>
-        </article>
-        <article class="panel project">
-          <div class="status">Portfolio case study · planned</div><h3>Warehouse Operations Dashboard</h3>
-          <p>A planned Power BI case study using sample warehouse data to explore productivity, picking performance, stock movement and operational trends.</p>
-          <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Operations</span></div>
-        </article>
-        <article class="panel project">
-          <div class="status">Portfolio case study · planned</div><h3>IT Support Performance Report</h3>
-          <p>A planned reporting project to analyse support tickets, response times, recurring issues and service trends, with recommendations for improving support delivery.</p>
-          <div class="tags"><span class="tag">Excel</span><span class="tag">Power BI</span><span class="tag">IT operations</span></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section id="certifications">
-    <div class="wrap">
-      <div class="section-head"><div class="eyebrow">Learning journey</div><h2>Certifications.</h2><p>Building a foundation in Microsoft's business applications and analytics ecosystem.</p></div>
-      <div class="certs">
-        <article class="panel cert"><div><h3>Microsoft Certified: Power Platform Fundamentals</h3><p>PL-900 · Completed</p></div><span class="pill">Achieved</span></article>
-        <article class="panel cert"><div><h3>Microsoft Certified: Power BI Data Analyst Associate</h3><p>PL-300 · Preparing</p></div><span class="pill">In progress</span></article>
-      </div>
-    </div>
-  </section>
-
-  <section id="contact">
-    <div class="wrap contact">
-      <div>
-        <div class="eyebrow">Let's connect</div>
-        <h2 style="font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.08;letter-spacing:-.05em;margin:12px 0">Have a project or opportunity in mind?</h2>
-        <p style="color:var(--muted)">I'm interested in opportunities across junior data analytics, IT support / operations and AI business solutions.</p>
-      </div>
-      <div class="contact-card">
-        <h3>Contact details</h3>
-        <p>Replace the placeholders below with your preferred professional contact details before publishing.</p>
-        <div class="focus-list">
-          <div class="focus-item"><i class="dot"></i><div><strong>Email</strong><span>enzokuhlespaito@gmail.com</span></div></div>
-          <div class="focus-item"><i class="dot"></i><div><strong>LinkedIn</strong><span>https://www.linkedin.com/in/siphesihle-ntwanambi-281196188</span></div></div>
-          <div class="focus-item"><i class="dot"></i><div><strong>GitHub / Projects</strong><span>github.com/siphesihle252</span></div></div>
-          <div class="focus-item"><i class="dot"></i><div><strong>Location</strong><span>Cape Town, South Africa</span></div></div>
+        <div class="hero-visual" aria-label="Illustration of Kubo business technology services">
+          <div class="visual-card visual-main">
+            <div class="visual-top"><span class="window-dots"><i></i><i></i><i></i></span><span class="visual-label">KUBO / BUSINESS OVERVIEW</span></div>
+            <div class="visual-heading">Your business,<br><b>working smarter.</b></div>
+            <div class="visual-metrics">
+              <div><span class="metric-icon blue">▦</span><small>IT SUPPORT</small><strong>Reliable</strong></div>
+              <div><span class="metric-icon teal">↗</span><small>DATA INSIGHTS</small><strong>Clearer</strong></div>
+            </div>
+            <div class="visual-chart"><span style="height:32%"></span><span style="height:48%"></span><span style="height:42%"></span><span style="height:70%"></span><span style="height:58%"></span><span style="height:88%"></span><span style="height:76%"></span><span style="height:100%"></span></div>
+            <div class="visual-footer"><span class="status-dot"></span> Technology made practical</div>
+          </div>
+          <div class="floating-chip chip-one"><span>✧</span> Digital solutions</div>
+          <div class="floating-chip chip-two"><span>✓</span> Built around your needs</div>
+          <div class="visual-orbit"></div>
         </div>
       </div>
+      <div class="container hero-bottom"><span>SUPPORTING BUSINESSES IN</span><b>KRAAIFONTEIN</b><i></i><b>BRACKENFELL</b><i></i><b>BELLVILLE</b></div>
+    </section>
+
+    <section class="intro section-sm">
+      <div class="container intro-grid">
+        <p class="eyebrow">THE KUBO APPROACH</p>
+        <h2>Good technology should make business <span>easier.</span></h2>
+        <p>Whether you need reliable computer support, a professional website, better reporting or less manual admin, Kubo helps you take the next step without unnecessary complexity.</p>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">WHAT WE DO</p><h2>Solutions for the way<br><span>you work.</span></h2></div>
+          <p>Start with one service or combine solutions as your business needs evolve.</p>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <div class="service-icon icon-blue">⌘</div><p class="card-kicker">01 / KUBO IT SUPPORT</p>
+            <h3>IT support</h3><p>Friendly, dependable technical assistance to keep your business connected and productive.</p>
+            <ul><li>Computer troubleshooting</li><li>Software installation</li><li>Microsoft 365 assistance</li><li>Remote support</li></ul>
+            <a href="#contact" class="text-link" data-service="IT Support">Enquire about IT support <span>→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon icon-teal">▣</div><p class="card-kicker">02 / KUBO DIGITAL</p>
+            <h3>Websites & digital</h3><p>Give customers a clear, professional way to discover and contact your business online.</p>
+            <ul><li>Business websites</li><li>Landing pages</li><li>Mobile-friendly design</li><li>WhatsApp contact integration</li></ul>
+            <a href="#contact" class="text-link" data-service="Website Development">Discuss a website <span>→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon icon-purple">▤</div><p class="card-kicker">03 / KUBO DATA</p>
+            <h3>Data & reporting</h3><p>Turn spreadsheets and business data into useful information for better decisions.</p>
+            <ul><li>Advanced Excel reporting</li><li>Sales dashboards</li><li>Power BI reports</li><li>Stock & operations reporting</li></ul>
+            <a href="#contact" class="text-link" data-service="Data Analytics">Improve your reporting <span>→</span></a>
+          </article>
+          <article class="service-card">
+            <div class="service-icon icon-orange">⟳</div><p class="card-kicker">04 / KUBO AUTOMATION</p>
+            <h3>Automation & AI</h3><p>Reduce repetitive admin with practical workflows and carefully chosen AI tools.</p>
+            <ul><li>Digital forms</li><li>Automated notifications</li><li>Power Automate workflows</li><li>AI solution discovery</li></ul>
+            <a href="#contact" class="text-link" data-service="Automation & AI">Explore automation <span>→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-art">
+          <div class="about-panel">
+            <span class="about-k">K</span>
+            <p>TECHNOLOGY<br><b>WITH PURPOSE.</b></p>
+            <div class="about-lines"><i></i><i></i><i></i></div>
+          </div>
+          <div class="about-note"><span>✦</span><div><b>People first</b><small>Solutions shaped around your business</small></div></div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">ABOUT KUBO</p>
+          <h2>A practical technology partner for <span>growing businesses.</span></h2>
+          <p>Kubo IT Solutions is a Cape Town-based technology services business focused on helping small and growing businesses make better use of technology.</p>
+          <p>Our approach brings together hands-on IT support, business operations experience, data reporting and modern digital tools. We focus on understanding the problem first, then recommending a solution that is useful, manageable and right-sized.</p>
+          <div class="about-values"><div><b>01</b><span>Understand the challenge</span></div><div><b>02</b><span>Build a practical solution</span></div><div><b>03</b><span>Support your next step</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio section" id="portfolio">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">OUR WORK</p><h2>Practical ideas.<br><span>Real business value.</span></h2></div>
+          <p>Explore sample projects that show the types of solutions Kubo can develop. Demonstrations are clearly labelled as concept work.</p>
+        </div>
+        <div class="portfolio-grid">
+          <article class="project-card project-wide">
+            <div class="project-preview preview-dashboard"><div class="mock-window"><div class="mock-bar"><i></i><i></i><i></i><span>SALES OVERVIEW / DEMO</span></div><div class="mock-kpis"><b>Monthly sales<small>R 84,250</small></b><b>Orders<small>326</small></b><b>Top category<small>Retail</small></b></div><div class="mock-bars"><i style="height:35%"></i><i style="height:50%"></i><i style="height:43%"></i><i style="height:72%"></i><i style="height:60%"></i><i style="height:88%"></i><i style="height:78%"></i></div></div></div>
+            <div class="project-info"><div><span class="project-type">EXCEL / POWER BI · CONCEPT DEMO</span><h3>Sales performance dashboard</h3><p>A sample reporting view to help a small business monitor sales trends and performance.</p></div><span class="project-number">01</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-preview preview-stock"><div class="stock-sheet"><div class="sheet-title">INVENTORY TRACKER <small>DEMO WORKBOOK</small></div><div class="sheet-row sheet-head"><span>ITEM</span><span>IN STOCK</span><span>STATUS</span></div><div class="sheet-row"><span>Product A</span><b>124</b><em class="in-stock">Healthy</em></div><div class="sheet-row"><span>Product B</span><b>18</b><em class="low-stock">Low</em></div><div class="sheet-row"><span>Product C</span><b>76</b><em class="in-stock">Healthy</em></div><div class="sheet-row"><span>Product D</span><b>6</b><em class="low-stock">Reorder</em></div></div></div>
+            <div class="project-info"><div><span class="project-type">EXCEL · CONCEPT DEMO</span><h3>Stock control tracker</h3><p>A simple way to monitor stock levels and identify items that need attention.</p></div><span class="project-number">02</span></div>
+          </article>
+          <article class="project-card">
+            <div class="project-preview preview-flow"><div class="flow-node">New customer enquiry</div><div class="flow-arrow">↓</div><div class="flow-node flow-blue">Automatic notification</div><div class="flow-arrow">↓</div><div class="flow-node flow-teal">Team follow-up</div><span class="flow-tag">WORKFLOW CONCEPT</span></div>
+            <div class="project-info"><div><span class="project-type">POWER AUTOMATE · CONCEPT</span><h3>Enquiry follow-up workflow</h3><p>A sample process to help teams respond to new customer enquiries consistently.</p></div><span class="project-number">03</span></div>
+          </article>
+        </div>
+        <p class="portfolio-disclaimer">Portfolio note: These are illustrative demonstration concepts, not claims of completed client projects. Ask us about a solution for your business.</p>
+      </div>
+    </section>
+
+    <section class="pricing section" id="pricing">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">INTRODUCTORY PRICING</p><h2>Clear starting points.<br><span>No unnecessary surprises.</span></h2></div>
+          <p>Every business is different. These launch prices help you understand typical starting costs; we'll confirm the scope before work begins.</p>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card"><p class="card-kicker">KUBO IT SUPPORT</p><h3>Remote support</h3><div class="price">R350 <small>/ session</small></div><p>For common technical issues and setup assistance.</p><ul><li>Remote troubleshooting</li><li>One support session</li><li>Next-step recommendations</li></ul><a class="button button-outline" href="#contact" data-service="Remote IT Support">Request support</a></article>
+          <article class="price-card price-featured"><span class="popular-label">POPULAR STARTER</span><p class="card-kicker">KUBO DIGITAL</p><h3>One-page website</h3><div class="price">R1,500 <small>/ once-off</small></div><p>A clean starting point for your business online.</p><ul><li>Responsive one-page design</li><li>Services and contact details</li><li>WhatsApp call-to-action</li></ul><a class="button button-primary" href="#contact" data-service="One-page Website">Start a website</a></article>
+          <article class="price-card"><p class="card-kicker">KUBO DATA</p><h3>Excel reporting</h3><div class="price">R500 <small>/ from</small></div><p>Make your spreadsheet easier to use and understand.</p><ul><li>Basic spreadsheet improvement</li><li>Formatting and structure</li><li>Simple summary view</li></ul><a class="button button-outline" href="#contact" data-service="Excel Reporting">Improve my Excel</a></article>
+        </div>
+        <div class="pricing-foot"><span>Need something more specific?</span><a href="#contact">Request a tailored quote <b>→</b></a></div>
+        <p class="pricing-disclaimer">Prices are introductory estimates in South African rand (ZAR). Final quotes depend on requirements, content, complexity and delivery timeframe. Domain names, paid hosting, licences, travel and third-party fees are excluded unless stated. A deposit may be required before work starts.</p>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-inner"><div><p class="eyebrow">LET'S MAKE TECHNOLOGY WORK FOR YOU</p><h2>Have a business challenge<br>we can help solve?</h2></div><a class="button button-light" href="#contact">Tell us what you need <span>→</span></a></div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy"><p class="eyebrow">GET IN TOUCH</p><h2>Let's talk about <span>your business.</span></h2><p>Tell us what you're trying to achieve. We'll discuss your needs and recommend a practical next step.</p>
+          <div class="contact-detail"><span class="detail-icon">⌖</span><div><small>BASED IN</small><b>Kraaifontein, Cape Town</b><span>Serving Brackenfell, Bellville and surrounding areas</span></div></div>
+          <div class="contact-detail"><span class="detail-icon">◷</span><div><small>WORKING HOURS</small><b>By appointment</b><span>Send an enquiry and we'll arrange a time.</span></div></div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <h3>Send an enquiry</h3>
+          <p>Complete the form and continue to WhatsApp with your message ready.</p>
+          <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="e.g. Alex" autocomplete="name" required>
+          <label for="business">Business name <span>(optional)</span></label><input id="business" name="business" type="text" placeholder="Your business" autocomplete="organization">
+          <label for="service">What do you need help with?</label><select id="service" name="service" required><option value="">Choose a service</option><option>IT Support</option><option>Website Development</option><option>Data Analytics</option><option>Automation & AI</option><option>Not sure yet</option></select>
+          <label for="message">Tell us a little about your project</label><textarea id="message" name="message" rows="4" placeholder="What would you like help with?" required></textarea>
+          <button class="button button-primary form-submit" type="submit">Continue to WhatsApp <span>↗</span></button>
+          <small class="form-note">Your message will open in WhatsApp for you to review and send.</small>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <a class="brand brand-footer" href="#home"><span class="brand-mark">K</span><span class="brand-copy"><strong>KUBO</strong><small>IT SOLUTIONS</small></span></a>
+      <p>Technology that works for your business.</p>
+      <div class="footer-links"><a href="#services">Services</a><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a></div>
     </div>
-  </section>
-</main>
-<footer><div class="wrap foot"><span>© <span id="year"></span> Siphesihle Ntwanambi</span><span>Built to showcase learning, projects and professional growth.</span></div></footer>
-<script>
-  const menu = document.querySelector('.menu');
-  const links = document.querySelector('.navlinks');
-  menu.addEventListener('click', () => {
-    const open = links.classList.toggle('open');
-    menu.setAttribute('aria-expanded', String(open));
-  });
-  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
-    links.classList.remove('open'); menu.setAttribute('aria-expanded', 'false');
-  }));
-  document.getElementById('year').textContent = new Date().getFullYear();
-</script>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Kubo IT Solutions. All rights reserved.</span><span>Cape Town, South Africa</span></div>
+  </footer>
+  <a class="floating-whatsapp" href="#contact" aria-label="Contact Kubo IT Solutions">Let's talk <span>↗</span></a>
 </body>
 </html>
