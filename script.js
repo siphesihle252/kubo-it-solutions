@@ -1,7 +1,7 @@
 // Kubo IT Solutions website settings
 // IMPORTANT: Replace the placeholder below with your WhatsApp number
 // in international format, without +, spaces or dashes. South Africa example: 27821234567.
-const KUBO_WHATSAPP_NUMBER = "27813554893";
+const KUBO_WHATSAPP_NUMBER = "27722136962";
 
 const menuButton = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
