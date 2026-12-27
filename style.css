@@ -357,3 +357,76 @@ footer a {
 .card-kicker {
   color: #F2DC18;
 }
+
+
+/* KUBO PREMIUM PRICING DESIGN */
+
+.pricing {
+  background: #171B20;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.pricing .section-heading h2 {
+  color: #FFFFFF;
+}
+
+.pricing .section-heading p {
+  color: #C5D0DA;
+}
+
+.price-card {
+  background: linear-gradient(145deg, #293744, #202830);
+  border: 1px solid #087FC4;
+  border-radius: 18px;
+  padding: 32px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.price-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 18px 40px rgba(8, 127, 196, 0.2);
+}
+
+.price-card h3 {
+  color: #FFFFFF;
+  font-size: 1.4rem;
+}
+
+.price-card .price,
+.price-card .amount {
+  color: #F2DC18;
+  font-weight: 800;
+}
+
+.price-card p,
+.price-card li {
+  color: #D5DEE6;
+  line-height: 1.7;
+}
+
+.price-card ul {
+  padding-left: 20px;
+}
+
+.price-card li::marker {
+  color: #08BCE8;
+}
+
+.price-card .button {
+  background: #087FC4;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.price-card .button:hover {
+  background: #08BCE8;
+  color: #171B20;
+}
+
+.pricing-disclaimer {
+  color: #AEBBC7;
+}
