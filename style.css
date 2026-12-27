@@ -431,3 +431,14 @@ footer a {
   color: #AEBBC7;
 }
 
+
+/* DARK TEXT FOR NEW CUSTOMER ENQUIRY */
+.preview-flow .flow-node:first-child {
+  background: #FFFFFF;
+  color: #25282B !important;
+  font-weight: 800;
+}
+
+.preview-flow .flow-node:first-child * {
+  color: #25282B !important;
+}
