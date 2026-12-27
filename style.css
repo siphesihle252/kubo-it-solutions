@@ -248,3 +248,112 @@ h3,
   }
 }
 
+
+/* KUBO TEXT VISIBILITY FIX */
+
+/* Main text */
+body,
+p,
+li,
+span,
+label,
+small,
+strong,
+em,
+blockquote {
+  color: #E8EDF2;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: #FFFFFF;
+}
+
+/* Secondary descriptions */
+.hero-intro,
+.hero-proof,
+.section-heading p,
+.service-card p,
+.project-info p,
+.contact-copy p,
+.about-copy p,
+.pricing-disclaimer,
+.portfolio-disclaimer {
+  color: #C5D0DA;
+}
+
+/* Navigation */
+.nav-links a {
+  color: #FFFFFF;
+}
+
+.nav-links a:hover {
+  color: #08BCE8;
+}
+
+/* Links */
+a:not(.button):not(.nav-cta) {
+  color: #08BCE8;
+}
+
+/* Service card headings */
+.service-card h3,
+.price-card h3,
+.project-info h3 {
+  color: #FFFFFF;
+}
+
+/* Card descriptions */
+.service-card p,
+.service-card li,
+.price-card p,
+.price-card li {
+  color: #D0D9E1;
+}
+
+/* Contact details */
+.contact-detail b {
+  color: #FFFFFF;
+}
+
+.contact-detail span {
+  color: #C5D0DA;
+}
+
+/* Form labels and placeholders */
+.contact-form label {
+  color: #FFFFFF;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  color: #FFFFFF;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #AEBBC7;
+}
+
+/* Footer */
+footer,
+footer p,
+footer span {
+  color: #D0D9E1;
+}
+
+footer a {
+  color: #08BCE8;
+}
+
+/* Keep yellow accents visible */
+.eyebrow,
+.card-kicker {
+  color: #F2DC18;
+}
