@@ -463,5 +463,18 @@ footer a {
     margin-top: 4px;
     font-size: 8px;
   }
+}
 
+/* FIX POWER AUTOMATE WORKFLOW TEXT VISIBILITY */
+
+.preview-flow .flow-node,
+.preview-flow .flow-node * {
+  color: #25282B !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  text-shadow: none !important;
+}
+
+.preview-flow .flow-node {
+  font-weight: 700;
 }
