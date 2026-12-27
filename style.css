@@ -476,3 +476,49 @@ footer a {
   }
 
 }
+
+/* FINAL MOBILE WORKFLOW AND WHATSAPP BUTTON FIX */
+
+/* Keep workflow steps neatly stacked */
+.preview-flow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: auto;
+  min-height: 260px;
+  padding: 20px 18px;
+  box-sizing: border-box;
+}
+
+/* Keep workflow boxes responsive */
+.preview-flow .flow-node {
+  width: min(100%, 240px);
+  box-sizing: border-box;
+  padding: 11px 12px;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+/* Give WORKFLOW CONCEPT its own row */
+.preview-flow .flow-tag {
+  position: relative !important;
+  top: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  left: auto !important;
+  display: block;
+  align-self: flex-end;
+  margin-top: 8px;
+  padding-top: 4px;
+  font-size: 8px;
+  color: #AEBBC7 !important;
+  background: transparent;
+}
+
+/* Make Let's talk text white */
+.floating-whatsapp,
+.floating-whatsapp span {
+  color: #FFFFFF !important;
+}
