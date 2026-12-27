@@ -77,3 +77,174 @@ h1{font-size:clamp(43px,5.4vw,68px);letter-spacing:-.055em;line-height:1.08;colo
 .price-featured { border-color:var(--brand-yellow); box-shadow:0 12px 35px rgba(242,220,24,.16); }
 .service-card li:before,.price-card li:before { color:#9a8500; }
 .footer { background:#202326; border-top:4px solid var(--brand-yellow); }
+
+
+/* KUBO DARK THEME */
+:root {
+  --dark-bg: #171b20;
+  --dark-section: #1e252c;
+  --dark-card: #29323b;
+  --dark-border: #3b4650;
+  --light-text: #f2f5f7;
+  --muted-text: #b2bec8;
+}
+
+/* Main background */
+body {
+  background: var(--dark-bg);
+  color: var(--light-text);
+}
+
+/* Navigation */
+.site-header {
+  background: rgba(23, 27, 32, 0.96);
+  border-bottom: 1px solid var(--dark-border);
+}
+
+.brand-copy strong,
+.nav-links {
+  color: var(--light-text);
+}
+
+.brand-copy small {
+  color: var(--muted-text);
+}
+
+.menu-toggle span {
+  background: var(--light-text);
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(120deg, #171b20, #202b35 65%, #252a22);
+}
+
+h1,
+h2,
+h3,
+.intro h2,
+.section-heading h2,
+.about h2,
+.contact h2 {
+  color: var(--light-text);
+}
+
+.hero-intro,
+.hero-proof,
+.section-heading > p,
+.intro-grid > p:last-child,
+.about-copy > p:not(.eyebrow) {
+  color: var(--muted-text);
+}
+
+/* Main sections */
+.intro,
+.pricing {
+  background: var(--dark-bg);
+}
+
+.services,
+.portfolio,
+.contact {
+  background: var(--dark-section);
+}
+
+/* Service and pricing cards */
+.service-card,
+.price-card,
+.project-card,
+.contact-form {
+  background: var(--dark-card);
+  border-color: var(--dark-border);
+  color: var(--light-text);
+}
+
+.service-card h3,
+.price-card h3,
+.project-info h3,
+.contact-form h3 {
+  color: var(--light-text);
+}
+
+.service-card > p:not(.card-kicker),
+.price-card > p:not(.card-kicker),
+.service-card li,
+.price-card li,
+.project-info p,
+.contact-copy > p:not(.eyebrow) {
+  color: var(--muted-text);
+}
+
+/* About section */
+.about-art {
+  background: linear-gradient(140deg, #202b35, #303024);
+}
+
+.about-note {
+  background: var(--dark-card);
+  color: var(--light-text);
+}
+
+.about-note small,
+.contact-detail span:last-child {
+  color: var(--muted-text);
+}
+
+/* Portfolio */
+.project-preview {
+  background: #252f39;
+}
+
+.portfolio-disclaimer,
+.pricing-disclaimer {
+  color: var(--muted-text);
+}
+
+/* Contact form */
+.contact-form label {
+  color: var(--light-text);
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  background: #1c232a;
+  color: #fff;
+  border-color: var(--dark-border);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #9aa7b2;
+}
+
+.contact-detail b {
+  color: var(--light-text);
+}
+
+/* Buttons and highlights */
+.button-ghost,
+.button-outline {
+  background: transparent;
+  color: var(--light-text);
+  border-color: var(--brand-cyan);
+}
+
+.button-ghost:hover,
+.button-outline:hover {
+  background: var(--brand-blue);
+  color: #fff;
+}
+
+.nav-cta {
+  background: var(--brand-blue);
+}
+
+/* Mobile navigation */
+@media (max-width: 720px) {
+  .nav-links {
+    background: #171b20;
+    border-color: var(--dark-border);
+  }
+}
+
